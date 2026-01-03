@@ -1,0 +1,24 @@
+# Afawzy - Android Security Testing Framework
+# Requirements
+
+# Note: This tool uses only Python standard library
+# No external Python packages are required
+
+# However, you must have Android SDK Platform-Tools installed
+# which provides ADB (Android Debug Bridge)
+
+# System Requirements:
+# - Python 3.7 or higher
+# - Android SDK Platform-Tools (for ADB)
+# - USB drivers for your Android device (platform-specific)
+
+# Installation Instructions:
+# See README.md for detailed installation instructions
+
+# Python Standard Library modules used:
+# - sys
+# - os
+# - argparse
+# - subprocess
+# - datetime
+# - typing
